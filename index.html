@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Dia das Mães 💐</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TELA INICIAL -->
+  <div class="start-screen" id="startScreen">
+    <h1>Bem vindo ao seu presente mãe 💖</h1>
+
+    <button id="openGiftBtn">
+      Abrir presente 🎁
+    </button>
+  </div>
+
+  <!-- CONTEÚDO -->
+  <div id="mainContent" style="display: none;">
+
+    <!-- Pétalas -->
+    <div class="petals-bg" id="petalsBg"></div>
+
+    <div class="wrapper">
+
+      <!-- HEADER -->
+      <header>
+        <h1 class="tagline">Feliz <span>Dia das Mães</span> 💐</h1>
+        <p class="sub">Para a mulher mais especial da nossa vida</p>
+        <hr class="divider">
+      </header>
+
+      <!-- FRASES -->
+      <div class="frases-track">
+        <div class="frases-belt" id="frasesBelt"></div>
+      </div>
+
+      <!-- CARROSSEL -->
+      <section class="carousel-section">
+
+        <div class="carousel-container" id="carousel">
+
+          <div class="slide-num" id="slideNum">
+            1 / 12
+          </div>
+
+          <div id="slidesWrapper"></div>
+
+          <div class="click-hint">
+            toque para avançar ›
+          </div>
+
+        </div>
+
+        <div class="dots" id="dots"></div>
+
+        <!-- NOVO BOTÃO -->
+        <button id="btnAlbum">Ver Álbum 📸</button>
+
+      </section>
+
+      <!-- NOVA SEÇÃO DE ÁLBUM -->
+      <section id="albumSection" style="display:none;">
+        <h2>📸 Álbum Completo</h2>
+        <div class="album-content" id="albumContent"></div>
+        <button id="btnVoltar">Voltar</button>
+      </section>
+
+      <!-- CARTINHA -->
+      <div class="cartinha" id="cartinha">
+
+        <h2>💌 Uma cartinha para você</h2>
+
+        <p>
+          Mãe, obrigado por tudo que você faz por nós.
+          Você é nossa força, nosso abrigo e nosso maior exemplo.
+          Cada foto desse presente guarda um momento especial
+          que vivemos ao seu lado.
+        </p>
+
+        <p>
+          Nunca vamos conseguir agradecer tudo o que você faz,
+          mas queremos que saiba que te amamos mais do que tudo.
+        </p>
+
+        <p class="assinatura">
+          Com amor, Davi Andreoni / Lucas Andreoni 💖
+        </p>
+
+      </div>
+
+      <footer>
+        <p>💐 Feliz Dia das Mães · Com todo carinho</p>
+      </footer>
+
+    </div>
+
+  </div>
+
+  <!-- MÚSICA -->
+  <audio id="bgMusic" autoplay loop>
+    <source src="audiomae.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="images.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
